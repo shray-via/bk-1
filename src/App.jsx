@@ -41,7 +41,7 @@ export default function App() {
         >
           {[
             { icon: Library, label: 'Curated categories', value: '3 shelves' },
-            { icon: BookOpen, label: 'Fresh picks', value: '9 books' },
+            { icon: BookOpen, label: 'Fresh picks', value: '30 books' },
             { icon: Sparkles, label: 'Reading mood', value: 'New & notable' },
           ].map((item) => (
             <div key={item.label} className="flex items-center gap-4 rounded-2xl bg-white p-4 shadow-sm">
